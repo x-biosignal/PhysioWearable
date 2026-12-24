@@ -1,5 +1,15 @@
 # Changelog
 
+## PhysioWearable 0.5.6
+
+- [`summarizeSleepStages()`](https://x-biosignal.github.io/PhysioWearable/reference/summarizeSleepStages.md)
+  measures sleep-onset latency from elapsed time. Overlapping
+  time-in-bed records are counted once and no longer split a continuous
+  recording into separate nights.
+- ENMO, ENMOa and MAD reject invalid epoch lengths and lengths that
+  round to zero samples. These could previously be treated as one
+  sample.
+
 ## PhysioWearable 0.5.5
 
 ### Documentation

@@ -31,8 +31,9 @@ computeMAD(accel, sampling_rate = NULL, epoch_sec = NULL, unit = c("g", "mg"))
 
 - epoch_sec:
 
-  Epoch length in seconds for aggregation; `NULL` returns a single MAD
-  over the whole signal.
+  Positive epoch length in seconds, rounded to the nearest sample. At
+  least one complete epoch is required. A trailing partial epoch is
+  dropped. `NULL` returns a single MAD over the whole signal.
 
 - unit:
 

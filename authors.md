@@ -10,14 +10,14 @@ Source:
 [`inst/CITATION`](https://github.com/x-biosignal/PhysioWearable/blob/main/inst/CITATION)
 
 Matsui Y (2026). *PhysioWearable: Free-Living Wearable Accelerometry for
-the Physio Ecosystem*. R package version 0.1.0,
+the Physio Ecosystem*. R package version 0.5.6,
 <https://github.com/x-biosignal/PhysioWearable>.
 
     @Manual{,
       title = {PhysioWearable: Free-Living Wearable Accelerometry for the Physio Ecosystem},
       author = {Yusuke Matsui},
       year = {2026},
-      note = {R package version 0.1.0},
+      note = {R package version 0.5.6},
       url = {https://github.com/x-biosignal/PhysioWearable},
     }
 

@@ -5,7 +5,10 @@ Vendor-agnostic engine behind
 given sleep-stage intervals labelled by any scheme (Apple
 `AsleepCore/Deep/REM`, Fitbit `light/deep/rem/wake`, ...), compute
 per-night sleep metrics. Consecutive intervals are grouped into nights
-whenever the gap between them exceeds `gap_min`.
+whenever the gap between them exceeds `gap_min`. Overlapping time-in-bed
+intervals are counted once. Sleep-onset latency is the elapsed time from
+the start of the night to the first sleep stage. Sleep and wake stages
+should not overlap each other.
 
 ## Usage
 

@@ -35,8 +35,9 @@ computeENMOa(
 
 - epoch_sec:
 
-  Epoch length in seconds for aggregation; `NULL` returns the per-sample
-  ENMOa.
+  Positive epoch length in seconds, rounded to the nearest sample. At
+  least one complete epoch is required. A trailing partial epoch is
+  dropped. `NULL` returns the per-sample ENMOa.
 
 - unit:
 

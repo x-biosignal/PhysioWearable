@@ -11,7 +11,7 @@ required.
 ``` r
 
 library(PhysioWearable)
-#> PhysioWearable v0.5.5 - free-living wearable accelerometry
+#> PhysioWearable v0.5.6 - free-living wearable accelerometry
 set.seed(1)
 ```
 
