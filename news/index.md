@@ -1,5 +1,12 @@
 # Changelog
 
+## PhysioWearable 0.5.7
+
+### Validation
+
+- Check the AX3 recording against GGIR for both the original sampling
+  grid and the updated grid produced by GGIRread 1.2.0.
+
 ## PhysioWearable 0.5.6
 
 - [`summarizeSleepStages()`](https://x-biosignal.github.io/PhysioWearable/reference/summarizeSleepStages.md)
